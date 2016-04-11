@@ -7,8 +7,10 @@
     String[] tagArr5 = new String[] { "1", "2", "5", "6" };
 
 以图的形式存储：
+
 ![demo展示效果](http://i.imgur.com/hXiFhvb.png)
 
+也就是将每行的字母当成一个标签，做成一个无向图。
 可以直接运行 src/main/java/nd.esp.com.neo4j.example 下的 UndirectedGraphForManyTagArrByBatchInsertionExample.java类。
 运行效果为：
 
