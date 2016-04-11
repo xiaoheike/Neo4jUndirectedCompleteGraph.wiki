@@ -10,7 +10,8 @@
 
 ![demo展示效果](http://i.imgur.com/hXiFhvb.png)
 
-也就是将每行的字母当成一个标签，做成一个无向图。
+也就是将每行的字母当成一个标签，做成一个无向图。由于第一行字符串与第二行字符串有相同的字母"D"，所以两个无向图就会有关联。其他的情况也是类似的。关系是有权重的，例如已经存在关系"A"--"B"，那么当再次创建关系"A"--"B"或者"B"--"A"时就会在关系权重上增加1。
+
 可以直接运行 src/main/java/nd.esp.com.neo4j.example 下的 UndirectedGraphForManyTagArrByBatchInsertionExample.java类。
 运行效果为：
 
